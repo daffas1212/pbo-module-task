@@ -9,7 +9,7 @@ class SiswaSMA : Siswa
 
     public void UjianNasional()
     {
-        Console.WriteLine(nama + " sedang mengikuti ujian nasional");
+        Console.WriteLine(nama + " sedang mengikuti ujian SNBT");
     }
 
     public override void Aktivitas()
